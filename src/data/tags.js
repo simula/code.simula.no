@@ -31,6 +31,7 @@ export const TAG_DEFINITIONS = [
     { tag: 'javascript',        label: 'JavaScript',              category: 'language' },
     { tag: 'r',                 label: 'R',                       category: 'language' },
     { tag: 'polyglot',          label: 'Polyglot',                category: 'language' },
+    { tag: 'yaml',              label: 'YAML',                    category: 'language' },
 ]
 
 const tagsByCategory = category =>
